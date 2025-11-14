@@ -1,0 +1,17 @@
+:root {
+  --bg: #fff;
+  --text: #000;
+}
+
+[data-theme="dark"] {
+  --bg: #111;
+  --text: #eee;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  padding: 20px;
+  font-family: Arial;
+}
+/*# sourceMappingURL=03-theme-toggle.4d663569.css.map */
